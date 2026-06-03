@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there 👋, I'm Lucia
 
-<!--
-**xiaomei011206-beep/xiaomei011206-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+🎓 International student currently studying in Taiwan.
 
-Here are some ideas to get you started:
+💻 Interested in Programming, Artificial Intelligence, Business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python Programming
+- Business Communication
+- International Business
+
+🏸 Hobbies:
+- Playing Badminton
+- Swimming
+- Playing games
+- Learning New Technologies
+
+## Skills
+- Python
+- Microsoft Office
+- Presentation Design
+- Business Writing
+
+## Projects
+Here are some projects I am working on:
+- Python Mini Games
+- AI Presentation Videos
+- Business Presentation Projects
+- Academic Assignments and Reports
+
+## Goals
+- Improve my programming skills
+- Build useful AI projects
+- Create a strong portfolio on GitHub
+- Develop professional business communication skills
+
+## Contact
+📧 Email: xiaomei011206@gmail.com
+
+🌐 GitHub: https://github.com/your-username
